@@ -3,7 +3,9 @@
 toc::[]
 
 == stop and rejoin node
+```
 rabbitmqctl forget_cluster_node rabbit@rabbitmq3
+```
 
 == Check connection
 https://blog.sleeplessbeastie.eu/2017/07/10/how-to-check-connection-to-the-rabbitmq-message-broker/
